@@ -1,5 +1,22 @@
 # DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff Tool (Zero Cloud Uploads)
 
+> **Free vs. Paid — please read first:** DiffLocal is **not a fully free tool**.
+> The **Free Lite** version ($0+ on Gumroad) is a **web demo limited to the first 40 paragraphs** — try it instantly, no install, no upload.
+> The full **DiffLocal Pro ($39 one-time, no subscription)** unlocks unlimited documents, a printable audit HTML report, a review-checklist CSV export, and a standalone offline `.html` file you can keep forever.
+>
+> - ▶️ **Try Free Lite ($0+) — live demo:** https://mscsupport2026-lab.github.io/difflocal-demo/
+> - 🛒 **Get DiffLocal Pro ($39 one-time) on Gumroad:** https://mscassist.gumroad.com/l/difflocal-pro
+
+## Free Lite ($0+) vs. Pro ($39) — at a glance
+
+| | Free Lite ($0+) | DiffLocal Pro ($39 one-time) |
+|---|---|---|
+| Try instantly in your browser | ✅ Web demo | ✅ + standalone offline file |
+| Compare.docx ↔ PDF ↔ text | ✅ First 40 paragraphs | ✅ Unlimited |
+| Printable audit HTML report | — | ✅ |
+| Review-checklist CSV export | — | ✅ |
+| Monthly fee | $0 | $0 — one-time payment only |
+
 **Compare confidential NDAs, MSAs, SOWs, and proposals directly in your browser—with zero cloud uploads and zero monthly subscriptions.**
 
 - **Try the Free 1-Click Live Demo (First 40 Paragraphs):** [https://mscsupport2026-lab.github.io/difflocal-demo/](https://mscsupport2026-lab.github.io/difflocal-demo/)
