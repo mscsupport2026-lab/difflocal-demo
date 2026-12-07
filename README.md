@@ -17,6 +17,10 @@
 | Review-checklist CSV export | — | ✅ |
 | Monthly fee | $0 | $0 — one-time payment only |
 
+![DiffLocal comparison view](assets/screenshot_difflocal_comparison_en.png)
+
+![Lite vs Pro comparison](assets/gallery_difflocal_lite_vs_pro_en.jpg)
+
 **Compare confidential NDAs, MSAs, SOWs, and proposals directly in your browser—with zero cloud uploads and zero monthly subscriptions.**
 
 - **Try the Free 1-Click Live Demo (First 40 Paragraphs):** [https://mscsupport2026-lab.github.io/difflocal-demo/](https://mscsupport2026-lab.github.io/difflocal-demo/)
