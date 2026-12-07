@@ -22,6 +22,9 @@
   main { max-width: 1240px; margin: 20px auto 40px; padding: 0 16px; }
   .demo-banner { background: #ecfdf5; border: 1px solid #34d399; color: #065f46; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.84rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
   .demo-banner a { color: #065f46; font-weight: 800; }
+  .demo-footer { margin-top: 16px; padding: 12px 14px; text-align: center; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
+  .demo-footer a { color: #1d4ed8; font-weight: 700; text-decoration: none; }
+  .demo-footer a:hover { text-decoration: underline; }
   .grid-2 { display: grid; grid-template-columns: 1fr; gap: 14px; }
   @media (min-width: 860px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; box-shadow: 0 1px 3px rgba(15,23,42,0.05); }
@@ -87,7 +90,11 @@
 <main>
   <div class="demo-banner">
     <span><strong>Live 1-Click Offline Demo:</strong> Click <em>"Load Sample Contract"</em> or drop your own <code>.docx</code> / <code>.pdf</code> files below. Zero cloud uploads (<code>connect-src 'none'</code>).</span>
-    <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Get Full Pro Edition ($39 One-Time) →</a>
+    <span style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+      <a href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Free Offline Lite ($0+)</a>
+      <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Get Full Pro ($39) →</a>
+    </span>
   </div>
   <div class="grid-2">
     <section class="card">
@@ -149,7 +156,8 @@
     </p>
     <div class="upsell-actions">
       <a class="btn-cta-pro" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Get DiffLocal Pro ($39 One-Time) on Gumroad →</a>
-      <a class="btn-cta-sec" href="#oldDrop">Keep Testing Free Demo ↑</a>
+      <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite ($0+)</a>
+      <a class="btn-cta-sec" href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
     </div>
   </section>
 
@@ -159,6 +167,15 @@
     2. <strong>Supported Formats</strong>: Word (<code>.docx</code>), text-layer PDFs, and plain text (<code>.txt</code> / <code>.md</code>). Scanned image-only PDFs (without OCR text) and legacy binary <code>.doc</code> files are not supported.<br>
     3. <strong>Not Legal Advice</strong>: DiffLocal is strictly a text comparison and audit-reporting utility. Always verify final contract terms with a qualified attorney before signing.
   </div>
+  <footer class="demo-footer">
+    <a href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">GitHub Repo &amp; README</a>
+    <span>·</span>
+    <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite ($0+)</a>
+    <span>·</span>
+    <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">DiffLocal Pro ($39 One-Time)</a>
+    <span>·</span>
+    <a href="https://mscsupport2026-lab.github.io/?lang=en" target="_blank" rel="noopener noreferrer">MG Ventures Offline Tools Hub</a>
+  </footer>
 </main>
 
 <script>
