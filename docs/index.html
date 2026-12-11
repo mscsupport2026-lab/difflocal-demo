@@ -22,6 +22,9 @@
   main { max-width: 1240px; margin: 20px auto 40px; padding: 0 16px; }
   .demo-banner { background: #ecfdf5; border: 1px solid #34d399; color: #065f46; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.84rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
   .demo-banner a { color: #065f46; font-weight: 800; }
+  .btn-sample-top { background: #047857; color: #fff; border: 1px solid #065f46; padding: 7px 13px; border-radius: 8px; font-size: 0.82rem; font-weight: 800; cursor: pointer; }
+  .btn-sample-top:hover { background: #065f46; }
+  .ph-pill-link { background: #1d4ed8; color: #fff !important; text-decoration: none; padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; }
   .demo-footer { margin-top: 16px; padding: 12px 14px; text-align: center; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
   .demo-footer a { color: #1d4ed8; font-weight: 700; text-decoration: none; }
   .demo-footer a:hover { text-decoration: underline; }
@@ -89,11 +92,14 @@
 
 <main>
   <div class="demo-banner">
-    <span><strong>Live 1-Click Offline Demo:</strong> Click <em>"Load Sample Contract"</em> or drop your own <code>.docx</code> / <code>.pdf</code> files below. Zero cloud uploads (<code>connect-src 'none'</code>).</span>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+      <button id="btnSampleTop" type="button" class="btn-sample-top">▶ Try 1-Click Sample Contract</button>
+      <span><strong>100% Local Demo:</strong> Drop your own <code>.docx</code> / <code>.pdf</code> below or verify <strong>0 requests</strong> in DevTools (<code>connect-src 'none'</code>).</span>
+    </div>
     <span style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
       <a href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-      <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Free Offline Lite ($0+)</a>
-      <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Get Full Pro ($39) →</a>
+      <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Free Offline Lite (Type $0)</a>
+      <a class="ph-pill-link" href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">🎉 Launch Special: Pro $29 ($10 Off w/ PHLAUNCH) →</a>
     </span>
   </div>
   <div class="grid-2">
@@ -151,12 +157,13 @@
     <p>
       Upgrade to <strong>DiffLocal Pro ($39 one-time — no recurring subscriptions)</strong> for
       <strong>unlimited document length</strong>, <strong>1-click Printable Audit HTML Reports (Save as PDF)</strong>,
-      <strong>Excel / Sheets Review Checklist CSV exports</strong>, and a single self-contained offline <code>.html</code> app that runs forever without internet.
-      Save $180+/year vs. cloud diff subscriptions.
+      <strong>Excel / Sheets Review Checklist CSV exports</strong>, and a single self-contained offline <code>.html</code> app that runs forever without internet.<br>
+      <strong style="color:#fde047;">🎉 Product Hunt Launch Special (First 50 Makers):</strong> Use code <code>PHLAUNCH</code> for <strong>$10 OFF ($39 → $29 one-time)</strong>.
     </p>
     <div class="upsell-actions">
-      <a class="btn-cta-pro" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Get DiffLocal Pro ($39 One-Time) on Gumroad →</a>
-      <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite ($0+)</a>
+      <a class="btn-cta-pro" href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">🎉 Get DiffLocal Pro ($29 w/ PHLAUNCH — $10 Off) →</a>
+      <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite (Type $0)</a>
+      <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Standard Pro Page ($39)</a>
       <a class="btn-cta-sec" href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
     </div>
   </section>
@@ -170,11 +177,11 @@
   <footer class="demo-footer">
     <a href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">GitHub Repo &amp; README</a>
     <span>·</span>
-    <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite ($0+)</a>
+    <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite (Type $0)</a>
     <span>·</span>
-    <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">DiffLocal Pro ($39 One-Time)</a>
+    <a href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">DiffLocal Pro ($29 w/ PHLAUNCH — $10 Off)</a>
     <span>·</span>
-    <a href="https://mscsupport2026-lab.github.io/?lang=en" target="_blank" rel="noopener noreferrer">MG Ventures Offline Tools Hub</a>
+    <a href="https://mscsupport2026-lab.github.io/?lang=en" target="_blank" rel="noopener noreferrer">MG Ventures Offline Tools Hub (10 Tools)</a>
   </footer>
 </main>
 
@@ -1040,6 +1047,13 @@ function exportChangesChecklistCsvEn(diffResult) {
   bindDrop("newDrop", "newFile", "new");
 
   $("btnSample").addEventListener("click", loadContractSample);
+  if ($("btnSampleTop")) {
+    $("btnSampleTop").addEventListener("click", () => {
+      loadContractSample();
+      const kpi = $("kpiChanges");
+      if (kpi && kpi.scrollIntoView) kpi.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
   $("btnCompare").addEventListener("click", runDiff);
   $("btnClear").addEventListener("click", () => {
     state.oldDoc = { name: "", type: "", paragraphs: [] };
