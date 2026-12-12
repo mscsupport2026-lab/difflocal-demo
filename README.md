@@ -69,3 +69,6 @@ When a client returns a redlined contract as a PDF while your original draft is 
 - Strictly a text comparison utility—does not provide legal advice.
 
 Built by **MG Ventures**.
+
+- Related: [PDF & Contract Diff 3-Year Cost Watch](https://mscsupport2026-lab.github.io/pdf-compare-cost-watch/)
+
