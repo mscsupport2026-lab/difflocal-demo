@@ -1,74 +1,76 @@
-# DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff Tool (Zero Cloud Uploads)
+# DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff in One HTML File
 
-> **Free vs. Paid — please read first:** DiffLocal is **not a fully free tool**.
-> The **Free Lite** version ($0+ on Gumroad) is a **web demo limited to the first 40 paragraphs** — try it instantly, no install, no upload.
-> The full **DiffLocal Pro ($39 one-time, no subscription)** unlocks unlimited documents, a printable audit HTML report, a review-checklist CSV export, and a standalone offline `.html` file you can keep forever.
->
-> - ▶️ **Try Free Lite ($0+) — live demo:** https://mscsupport2026-lab.github.io/difflocal-demo/
-> - 🛒 **Get DiffLocal Pro ($39 one-time) on Gumroad:** https://mscassist.gumroad.com/l/difflocal-pro
+**Compare confidential NDAs, MSAs, SOWs, and client redlines directly in your browser — with zero cloud uploads, zero installs, and zero monthly subscriptions.**
 
-## Free Lite ($0+) vs. Pro ($39) — at a glance
+- 🚀 **[Try the Free 1-Click Live Demo (No Signup · First 40 Paragraphs)](https://mscsupport2026-lab.github.io/difflocal-demo/)**
+- 🆓 **[Grab Free Offline Lite HTML ($0+ on Gumroad — enter `0` for free)](https://mscassist.gumroad.com/l/difflocal-lite)**
+- 🎉 **[Get DiffLocal Pro — $29 Launch Offer ($10 Off $39 w/ code `PHLAUNCH` through Dec 31)](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)**
 
-| | Free Lite ($0+) | DiffLocal Pro ($39 one-time) |
-|---|---|---|
-| Try instantly in your browser | ✅ Web demo | ✅ + standalone offline file |
-| Compare.docx ↔ PDF ↔ text | ✅ First 40 paragraphs | ✅ Unlimited |
-| Printable audit HTML report | — | ✅ |
-| Review-checklist CSV export | — | ✅ |
-| Monthly fee | $0 | $0 — one-time payment only |
+![DiffLocal 0 Network Requests Proven Locally in Chrome DevTools](assets/zero-network-proof.png)
 
-![DiffLocal comparison view](assets/screenshot_difflocal_comparison_en.png)
+---
 
-![Lite vs Pro comparison](assets/gallery_difflocal_lite_vs_pro_en.jpg)
+## Verify Zero Cloud Uploads Yourself in 5 Seconds
 
-**Compare confidential NDAs, MSAs, SOWs, and proposals directly in your browser—with zero cloud uploads and zero monthly subscriptions.**
+Don't trust a "100% client-side" marketing badge. Every edition of DiffLocal is a **3.1 MB self-contained single HTML file** (`548`-line zero-dependency pure-JS diff/PKZIP core + inline Mozilla PDF.js Apache-2.0) enforced by:
 
-- **Try the Free 1-Click Live Demo (First 40 Paragraphs):** [https://mscsupport2026-lab.github.io/difflocal-demo/](https://mscsupport2026-lab.github.io/difflocal-demo/)
-- **Get the Full Offline Pro Edition ($39 One-Time on Gumroad):** `https://mscassist.gumroad.com/l/difflocal-pro`
+```html
+<meta http-equiv="Content-Security-Policy"
+  content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+```
+
+1. Open the **[Live Demo](https://mscsupport2026-lab.github.io/difflocal-demo/)** (or open the downloaded Lite/Pro `.html` file from `file://` in Airplane Mode).
+2. Open **DevTools → Network → Clear**.
+3. Click **"Try 1-Click Sample Contract"** (or drop your own `.docx` / `.pdf` files).
+4. Verify **0 outbound requests & 0 bytes sent** — zero analytics, zero cookie banners, zero remote fonts.
 
 ---
 
 ## Why We Built This
 
-When a client returns a redlined contract as a PDF while your original draft is in Word (`.docx`), you usually face an ugly choice:
-1. Upload a confidential NDA or MSA to a free online diff website (violating client confidentiality).
-2. Pay **$15–$40/month** (Diffchecker Desktop) or **$199+/year** (Draftable) for an offline tool you only need a few times a month.
+When a client returns a redlined PDF against your original Word (`.docx`) draft, freelancers and small teams usually face two bad options:
 
-**DiffLocal** runs as a **single self-contained HTML file** locked down by `Content-Security-Policy: connect-src 'none'`. Both the `.docx` parser and Mozilla PDF.js (Apache 2.0) run 100% locally inside your browser—even in airplane mode.
+1. Drop a confidential NDA or MSA into a free online diff website (third-party server risk).
+2. Pay for **Adobe Acrobat Pro** (`$239.88–$359.88/yr`, since Acrobat Standard excludes Compare Files — plus up to a **50% early cancellation fee** on annual plans) or **Draftable Desktop** (`$129–$261/yr`, Windows only).
+
+*(Comparing full PDF suites vs. diff-only? Try our verified Dec 2026 **[PDF & Contract Comparison 3-Year Cost Watch](https://mscsupport2026-lab.github.io/pdf-compare-cost-watch/)**.)*
 
 ---
 
-## Free Live Demo (Lite) vs. Full Offline Pro ($39 One-Time)
+## Engineering Highlights
 
-| Feature | Free Web Demo (Lite) | DiffLocal Pro ($39 One-Time) |
+- **Pure-JS `.docx` parser (no JSZip):** Reads ZIP End of Central Directory (`0x06054b50`) to handle Google Docs / Word Data Descriptors (`compressedSize = 0` in Local File Headers) and inflates `word/document.xml` via native `DecompressionStream("deflate-raw")`.
+- **Word Track Changes ghost-text removal:** Strips `<w:del>...</w:del>` blocks before single-pass `<w:t>` / `<w:tab/>` / `<w:br/>` extraction so deleted old prices never reappear as false changes.
+- **Smart Word ↔ PDF normalization:** Reconstructs spaces from PDF text-run x/y coordinates and normalizes curly quotes, em-dashes, non-breaking spaces, and `fi`/`fl` PDF ligatures.
+- **Two-stage LCS diff:** Aligns paragraphs first, then highlights inline word & currency token edits (`$5,000 Net 15` → `$4,500 Net 45`, IP shifts, hidden non-competes).
+
+---
+
+## Free Demo & Lite ($0+) vs. Full Offline Pro ($39 · $29 w/ `PHLAUNCH`)
+
+| Feature | Free Demo / Offline Lite ($0+) | DiffLocal Pro ($39 One-Time · $29 `PHLAUNCH`) |
 | :--- | :---: | :---: |
 | 100% Browser-Local / Zero Cloud Uploads (`connect-src 'none'`) | Yes | Yes |
-| Compare Word (`.docx`) ↔ PDF ↔ Text (Mixed Formats) | Yes | Yes |
-| Smart Word↔PDF Normalization (Curly Quotes, Dashes, PDF Ligatures, Case) | Yes | Yes |
-| 1-Click Sample Consulting Agreement Comparison | Yes | Yes |
+| Compare Word (`.docx`) ↔ PDF ↔ Plain Text (Mixed Formats) | Yes | Yes |
+| `<w:del>` Deletion Stripping & Word↔PDF Normalization | Yes | Yes |
+| 1-Click Sample Consulting Agreement (5 Hidden Edits) | Yes | Yes |
 | Document Length Limit | First 40 paragraphs | **Unlimited** |
 | **Printable Audit HTML Report** (Share / Print to PDF) | — | **Yes** |
 | **Excel / Google Sheets Review Checklist CSV Export** | — | **Yes** |
-| Standalone Offline `.html` File (Runs Forever on Win / Mac / Linux) | Web Demo | **Included** |
+| Standalone Offline `.html` File (Win / Mac / Linux · Free v1.x Updates) | Lite HTML ($0+) | **Pro HTML + 14-Day Bug-Fix or Refund Guarantee** |
 
 ---
 
-## Quick Start (Live Demo)
+## Honest Limitations & Disclaimer
 
-1. Open the [Live Demo](https://mscsupport2026-lab.github.io/difflocal-demo/).
-2. Click **"Load Sample Contract"** to immediately see silent edits caught (`$5,000 Net 15` → `$4,500 Net 45`, `30 days` → `7 days`, `upon full payment` → `upon creation`, plus a hidden Non-Compete clause)—or drag & drop your own `.docx` / `.pdf` files.
-3. Need unlimited pages, Printable Audit HTML Reports, and Review Checklist CSV exports?
-   **Get DiffLocal Pro ($39 One-Time) on Gumroad →** `https://mscassist.gumroad.com/l/difflocal-pro`
+- **Text-layer PDFs only:** Scanned image-only PDFs (without OCR text) are intentionally out of scope — DiffLocal detects missing text layers and warns you explicitly instead of showing a fake "0 changes" result.
+- **Not a full PDF editor:** Built strictly for contract/document comparison (legacy binary `.doc`, headers/footers, and margin comments are currently out of scope).
+- Uses Mozilla PDF.js (Apache-2.0) bundled locally. Strictly a text comparison utility — does not provide legal advice.
 
 ---
 
-## Limitations & Disclaimer
+## More Zero-Network Tools by MG Ventures (14 Free-to-Try Tools)
 
-- Supports Word (`.docx`), text-layer PDFs, and `.txt`/`.md`. Scanned image-only PDFs (without OCR text) and legacy binary `.doc` files are not supported.
-- Uses Mozilla PDF.js (Apache 2.0) bundled locally.
-- Strictly a text comparison utility—does not provide legal advice.
-
-Built by **MG Ventures**.
-
-- Related: [PDF & Contract Diff 3-Year Cost Watch](https://mscsupport2026-lab.github.io/pdf-compare-cost-watch/)
-
+- 📊 **[PDF & Contract Comparison 3-Year Cost Watch (Adobe Pro 50% Cancel Fee / Draftable / Foxit / Nitro)](https://mscsupport2026-lab.github.io/pdf-compare-cost-watch/)**
+- ✍️ **[E-Signature 4-Vendor 3-Year Cost & Envelope Trap Watch (DocuSign / Dropbox Sign / PandaDoc / SignWell)](https://mscsupport2026-lab.github.io/esign-cost-watch/)**
+- 🛠️ **[MG Ventures Offline Local Tools Hub (All 14 Free-to-Try Tools)](https://mscsupport2026-lab.github.io/?lang=en)**
