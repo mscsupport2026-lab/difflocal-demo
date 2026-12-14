@@ -1,4 +1,5 @@
 # DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff in One HTML File
+> **Live on Product Hunt (Dec 14, 2026):** Feedback welcome on [Product Hunt](https://www.producthunt.com/products/difflocal?launch=difflocal) — launch week code `PHLAUNCH` takes $10 off Pro ($29 one-time, first 50 makers through Dec 31).
 
 **Compare confidential NDAs, MSAs, SOWs, and client redlines directly in your browser — with zero cloud uploads, zero installs, and zero monthly subscriptions.**
 
