@@ -1,6 +1,10 @@
 # DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff in One HTML File
 > **Live on Product Hunt (Dec 14, 2026):** Feedback welcome on [Product Hunt](https://www.producthunt.com/products/difflocal?launch=difflocal) — launch week code `PHLAUNCH` takes $10 off Pro ($29 one-time, first 50 makers through Dec 31).
 
+![DiffLocal Pro 6-Second Offline Demo](https://raw.githubusercontent.com/mscsupport2026-lab/difflocal-demo/main/assets/demo_difflocal_en.gif)
+
+> **▶ Try Free Offline (0 Bytes Sent):** [1-Click Live Web Demo](https://mscsupport2026-lab.github.io/difflocal-demo/) · [Download Free Lite ($0) or Pro ($39 / code `PHLAUNCH` → $29) on Gumroad](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)
+
 **Compare confidential NDAs, MSAs, SOWs, and client redlines directly in your browser — with zero cloud uploads, zero installs, and zero monthly subscriptions.**
 
 - 🚀 **[Try the Free 1-Click Live Demo (No Signup · First 40 Paragraphs)](https://mscsupport2026-lab.github.io/difflocal-demo/)**
