@@ -3,7 +3,7 @@
 
 ![DiffLocal Pro 6-Second Offline Demo](https://raw.githubusercontent.com/mscsupport2026-lab/difflocal-demo/main/assets/demo_difflocal_en.gif)
 
-> **▶ Try Free Offline (0 Bytes Sent):** [1-Click Live Web Demo](https://mscsupport2026-lab.github.io/difflocal-demo/) · [Download Free Lite ($0) or Pro ($39 / code `PHLAUNCH` → $29) on Gumroad](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)
+> **▶ Try Free Offline (0 Bytes Sent):** [1-Click Live Web Demo](https://mscsupport2026-lab.github.io/difflocal-demo/) · [Download Free Lite ($0) or Pro (Early-Bird $19 (51% off $39, first 20) + Free Lite ($0)) on Gumroad](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)
 
 **Compare confidential NDAs, MSAs, SOWs, and client redlines directly in your browser — with zero cloud uploads, zero installs, and zero monthly subscriptions.**
 
