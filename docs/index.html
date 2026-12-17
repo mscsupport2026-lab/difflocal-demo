@@ -74,6 +74,23 @@
   .btn-cta-sec { display: inline-block; background: rgba(255,255,255,0.12); color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 0.86rem; border: 1px solid rgba(255,255,255,0.3); }
   .disclaimer { margin-top: 20px; padding: 14px 16px; background: #f1f5f9; border-radius: 10px; font-size: 0.78rem; color: #475569; }
   .hidden { display: none !important; }
+
+    /* === A4 Print Optimization (MG Ventures Standard) === */
+    @page { size: A4 portrait; margin: 10mm; }
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; box-shadow: none !important; }
+      html, body { background: #ffffff !important; color: #0f172a !important; font-size: 9pt !important; margin: 0 !important; padding: 0 !important; }
+      div, section, main, article { overflow: visible !important; max-height: none !important; }
+      .wrap, .container, main { max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      button, .btn, .btn-primary, .btn-secondary, .drop-zone, .dropzone, .upload-zone, .tabs, .tab-bar, .filter-bar, .actions, .cta-box, .upsell, .upsell-box, .demo-banner, .demo-footer, .promo-banner, .no-print, input[type="file"] { display: none !important; }
+      .tag { white-space: nowrap !important; }
+      header, .hero { padding: 10px 14px !important; margin-bottom: 10px !important; border-radius: 6px !important; }
+      h1, h2, h3 { break-after: avoid !important; page-break-after: avoid !important; }
+      .card, .panel, .kpi, .stat, tr { break-inside: avoid !important; page-break-inside: avoid !important; }
+      table { width: 100% !important; max-width: 100% !important; border-collapse: collapse !important; font-size: 8pt !important; }
+      thead { display: table-header-group !important; }
+      th, td { padding: 4px 5px !important; overflow-wrap: anywhere !important; word-break: break-word !important; }
+    }
 </style>
 </head>
 <body>
@@ -99,7 +116,7 @@
     <span style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
       <a href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
       <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Free Offline Lite (Type $0)</a>
-      <a class="ph-pill-link" href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">🎉 Launch Special: Pro $29 ($10 Off w/ PHLAUNCH) →</a>
+      <a class="ph-pill-link" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">🎉 Early-Bird: Pro $19 (First 20 · 51% Off $39) →</a>
     </span>
   </div>
   <div class="grid-2">
@@ -123,8 +140,8 @@
       <div class="btn-row">
         <button id="btnCompare" type="button" class="primary">Compare Documents</button>
         <button id="btnClear" type="button" class="danger">Clear</button>
-        <button type="button" disabled title="Included in DiffLocal Pro ($39)">Audit HTML Report (Pro)</button>
-        <button type="button" disabled title="Included in DiffLocal Pro ($39)">Review Checklist CSV (Pro)</button>
+        <button type="button" disabled title="Included in DiffLocal Pro ($19 Early-Bird · Reg. $39)">Audit HTML Report (Pro)</button>
+        <button type="button" disabled title="Included in DiffLocal Pro ($19 Early-Bird · Reg. $39)">Review Checklist CSV (Pro)</button>
       </div>
       <div class="btn-row">
         <label class="chk"><input id="optIgnoreTypo" type="checkbox" checked>Normalize Word↔PDF quotes, ligatures & spaces</label>
@@ -155,15 +172,14 @@
   <section class="upsell-box">
     <h3>Comparing Full-Length Contracts or Need Printable Audit Reports?</h3>
     <p>
-      Upgrade to <strong>DiffLocal Pro ($39 one-time — no recurring subscriptions)</strong> for
+      Upgrade to <strong>DiffLocal Pro ($19 Early-Bird one-time — regular $39, no recurring subscriptions)</strong> for
       <strong>unlimited document length</strong>, <strong>1-click Printable Audit HTML Reports (Save as PDF)</strong>,
       <strong>Excel / Sheets Review Checklist CSV exports</strong>, and a single self-contained offline <code>.html</code> app that runs forever without internet.<br>
-      <strong style="color:#fde047;">🎉 Product Hunt Launch Special (First 50 Makers):</strong> Use code <code>PHLAUNCH</code> for <strong>$10 OFF ($39 → $29 one-time)</strong>.
+      <strong style="color:#fde047;">🎉 Early-Bird Offer (First 20 Buyers · 14-Day Refund Guarantee):</strong> Get the full Pro edition for <strong>$19 one-time</strong> (regular $39 — 51% off, no promo code needed).
     </p>
     <div class="upsell-actions">
-      <a class="btn-cta-pro" href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">🎉 Get DiffLocal Pro ($29 w/ PHLAUNCH — $10 Off) →</a>
+      <a class="btn-cta-pro" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">🎉 Get DiffLocal Pro ($19 Early-Bird · 51% Off) →</a>
       <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite (Type $0)</a>
-      <a class="btn-cta-sec" href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">Standard Pro Page ($39)</a>
       <a class="btn-cta-sec" href="https://github.com/mscsupport2026-lab/difflocal-demo" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
     </div>
   </section>
@@ -179,7 +195,7 @@
     <span>·</span>
     <a href="https://mscassist.gumroad.com/l/difflocal-lite" target="_blank" rel="noopener noreferrer">Download Free Offline Lite (Type $0)</a>
     <span>·</span>
-    <a href="https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH" target="_blank" rel="noopener noreferrer">DiffLocal Pro ($29 w/ PHLAUNCH — $10 Off)</a>
+    <a href="https://mscassist.gumroad.com/l/difflocal-pro" target="_blank" rel="noopener noreferrer">DiffLocal Pro ($19 Early-Bird · Reg. $39)</a>
     <span>·</span>
     <a href="https://mscsupport2026-lab.github.io/?lang=en" target="_blank" rel="noopener noreferrer">MG Ventures Offline Tools Hub (14 Tools)</a>
   </footer>
@@ -653,6 +669,14 @@ function escCsv(v) {
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+function escCsvSafeText(v) {
+  let s = v === null || v === undefined ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) {
+    s = "'" + s;
+  }
+  return escCsv(s);
+}
+
 function renderInlineHtmlEn(inlineDiff, side = "both") {
   return (inlineDiff || [])
     .map((seg) => {
@@ -700,34 +724,48 @@ function exportAuditHtmlReportEn(diffResult, meta = {}) {
 <meta charset="UTF-8">
 <title>Document Diff Audit Report — ${escHtml(oldName)} vs ${escHtml(newName)}</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; margin: 24px; line-height: 1.6; }
-  h1 { font-size: 1.3rem; margin: 0 0 8px; }
-  .meta { font-size: 0.84rem; color: #475569; margin-bottom: 16px; background: #f8fafc; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }
-  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
-  .stat { padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.86rem; border: 1px solid #cbd5e1; background: #fff; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
-  th, td { border: 1px solid #cbd5e1; padding: 8px 10px; vertical-align: top; text-align: left; }
-  th { background: #f1f5f9; }
-  .c-idx { width: 40px; text-align: center; color: #64748b; }
-  .c-kind { width: 84px; text-align: center; }
-  .c-old, .c-new { width: 44%; word-break: break-word; }
+  @page { size: A4 landscape; margin: 10mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; margin: 20px; line-height: 1.55; }
+  .head-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
+  h1 { font-size: 1.25rem; margin: 0; }
+  .btn-print { padding: 8px 16px; border-radius: 8px; border: 1px solid #0f766e; background: #0f766e; color: #fff; font-weight: 700; font-size: 0.86rem; cursor: pointer; }
+  .meta { font-size: 0.82rem; color: #475569; margin-bottom: 12px; background: #f8fafc; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .stat { padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.84rem; border: 1px solid #cbd5e1; background: #fff; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.82rem; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  th, td { border: 1px solid #cbd5e1; padding: 7px 9px; vertical-align: top; text-align: left; }
+  th { background: #f1f5f9; font-weight: 700; }
+  .c-idx, th.c-idx { width: 42px; text-align: center; color: #64748b; white-space: nowrap; }
+  .c-kind, th.c-kind { width: 96px; text-align: center; white-space: nowrap; }
+  .c-old, .c-new { overflow-wrap: anywhere; word-break: break-word; }
   .ln { font-size: 0.72rem; color: #64748b; font-weight: 700; }
   .row-modified { background: #fffbeb; }
   .row-added { background: #ecfdf5; }
   .row-deleted { background: #fef2f2; }
-  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
-  .b-modified { background: #fde68a; color: #92400e; }
-  .b-added { background: #a7f3d0; color: #065f46; }
-  .b-deleted { background: #fecaca; color: #991b1b; }
-  .b-equal { background: #e2e8f0; color: #475569; }
-  .d-del { background: #fecaca; color: #991b1b; text-decoration: line-through; padding: 1px 2px; border-radius: 3px; }
-  .d-ins { background: #bbf7d0; color: #065f46; text-decoration: none; font-weight: 700; padding: 1px 2px; border-radius: 3px; }
-  .foot { margin-top: 20px; font-size: 0.76rem; color: #64748b; }
-  @media print { body { margin: 8mm; } }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+  .b-modified { background: #fde68a; color: #92400e; border: 1px solid #f59e0b; }
+  .b-added { background: #a7f3d0; color: #065f46; border: 1px solid #10b981; }
+  .b-deleted { background: #fecaca; color: #991b1b; border: 1px solid #ef4444; }
+  .b-equal { background: #e2e8f0; color: #475569; border: 1px solid #cbd5e1; }
+  .d-del { background: #fecaca; color: #991b1b; text-decoration: line-through; padding: 1px 3px; border-radius: 3px; }
+  .d-ins { background: #bbf7d0; color: #065f46; text-decoration: none; border-bottom: 1.5px solid #065f46; font-weight: 700; padding: 1px 3px; border-radius: 3px; }
+  .foot { margin-top: 16px; font-size: 0.74rem; color: #64748b; break-inside: avoid; page-break-inside: avoid; }
+  @media print {
+    body { margin: 0; font-size: 9pt; line-height: 1.45; }
+    .no-print { display: none !important; }
+    table { font-size: 8.5pt; }
+    th, td { padding: 5px 7px; }
+  }
 </style>
 </head>
 <body>
-  <h1>Document Comparison Audit Report (Generated by DiffLocal Pro)</h1>
+  <div class="head-row">
+    <h1>Document Comparison Audit Report (Generated by DiffLocal Pro)</h1>
+    <button type="button" class="btn-print no-print" onclick="window.print()">Print A4 / Save PDF</button>
+  </div>
   <div class="meta">
     <div><strong>Original (v1):</strong> ${escHtml(oldName)}</div>
     <div><strong>Revised (v2):</strong> ${escHtml(newName)}</div>
@@ -741,7 +779,8 @@ function exportAuditHtmlReportEn(diffResult, meta = {}) {
     <div class="stat">Unchanged: ${stats.equalCount}</div>
   </div>
   <table>
-    <thead><tr><th>#</th><th>Type</th><th>Original (${escHtml(oldName)})</th><th>Revised (${escHtml(newName)})</th></tr></thead>
+    <colgroup><col style="width:42px"><col style="width:96px"><col><col></colgroup>
+    <thead><tr><th class="c-idx">#</th><th class="c-kind">Type</th><th class="c-old">Original (${escHtml(oldName)})</th><th class="c-new">Revised (${escHtml(newName)})</th></tr></thead>
     <tbody>${trs || '<tr><td colspan="4" style="text-align:center;">No differences detected.</td></tr>'}</tbody>
   </table>
   <div class="foot">Generated 100% offline by DiffLocal Pro (MG Ventures). This report is an automated text diff summary and does not constitute legal advice.</div>
@@ -750,7 +789,7 @@ function exportAuditHtmlReportEn(diffResult, meta = {}) {
 }
 
 /**
- * Generates a UTF-8 BOM CSV review checklist for Excel / Google Sheets legal sign-off workflows.
+ * Generates a UTF-8 BOM CSV review checklist for Excel / Google Sheets legal sign-off workflows (Excel formula-safe).
  */
 function exportChangesChecklistCsvEn(diffResult) {
   const kindLabel = { modified: "Modified", added: "Added", deleted: "Deleted" };
@@ -771,7 +810,7 @@ function exportChangesChecklistCsvEn(diffResult) {
       "",
     ]);
   }
-  return "\uFEFF" + rows.map((row) => row.map(escCsv).join(",")).join("\r\n") + "\r\n";
+  return "\uFEFF" + rows.map((row, rIdx) => row.map((cell, cIdx) => (rIdx > 0 && (cIdx === 4 || cIdx === 5 || cIdx === 7) ? escCsvSafeText(cell) : escCsv(cell))).join(",")).join("\r\n") + "\r\n";
 }
 
 
@@ -956,7 +995,7 @@ function exportChangesChecklistCsvEn(diffResult) {
       const warn = document.createElement("div");
       warn.className = "alert";
       warn.textContent =
-        "Free Lite Demo compares the first 40 paragraphs. Upgrade to DiffLocal Pro ($39 one-time) for unlimited document length plus Audit HTML Report & Review Checklist CSV exports.";
+        "Free Lite Demo compares the first 40 paragraphs. Upgrade to DiffLocal Pro ($19 Early-Bird one-time, reg. $39) for unlimited document length plus Audit HTML Report & Review Checklist CSV exports.";
       alertBox.appendChild(warn);
     }
     if (diff.stats.totalChanges === 0) {
