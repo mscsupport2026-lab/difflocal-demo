@@ -1,15 +1,15 @@
 # DiffLocal — 100% Offline Word (.docx) ↔ PDF Contract Diff in One HTML File
-> **Live on Product Hunt (Dec 14, 2026):** Feedback welcome on [Product Hunt](https://www.producthunt.com/products/difflocal?launch=difflocal) — launch week code `PHLAUNCH` takes $10 off Pro ($29 one-time, first 50 makers through Dec 31).
+
 
 ![DiffLocal Pro 6-Second Offline Demo](https://raw.githubusercontent.com/mscsupport2026-lab/difflocal-demo/main/assets/demo_difflocal_en.gif)
 
-> **▶ Try Free Offline (0 Bytes Sent):** [1-Click Live Web Demo](https://mscsupport2026-lab.github.io/difflocal-demo/) · [Download Free Lite ($0) or Pro (Early-Bird $19 (51% off $39, first 20) + Free Lite ($0)) on Gumroad](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)
+> **▶ Try Free Offline (0 Bytes Sent):** [1-Click Live Web Demo](https://mscsupport2026-lab.github.io/difflocal-demo/) · [Download Free Lite ($0) or Pro ($19 Early-Bird (51% off $39, first 20 buyers) + Free Lite ($0)) on Gumroad](https://mscassist.gumroad.com/l/difflocal-pro)
 
 **Compare confidential NDAs, MSAs, SOWs, and client redlines directly in your browser — with zero cloud uploads, zero installs, and zero monthly subscriptions.**
 
 - 🚀 **[Try the Free 1-Click Live Demo (No Signup · First 40 Paragraphs)](https://mscsupport2026-lab.github.io/difflocal-demo/)**
 - 🆓 **[Grab Free Offline Lite HTML ($0+ on Gumroad — enter `0` for free)](https://mscassist.gumroad.com/l/difflocal-lite)**
-- 🎉 **[Get DiffLocal Pro — $29 Launch Offer ($10 Off $39 w/ code `PHLAUNCH` through Dec 31)](https://mscassist.gumroad.com/l/difflocal-pro?code=PHLAUNCH)**
+- 🎉 **[Get DiffLocal Pro — $19 Early-Bird (51% off $39, first 20 buyers)](https://mscassist.gumroad.com/l/difflocal-pro)**
 
 ![DiffLocal 0 Network Requests Proven Locally in Chrome DevTools](assets/zero-network-proof.png)
 
@@ -51,9 +51,9 @@ When a client returns a redlined PDF against your original Word (`.docx`) draft,
 
 ---
 
-## Free Demo & Lite ($0+) vs. Full Offline Pro ($39 · $29 w/ `PHLAUNCH`)
+## Free Demo & Lite ($0+) vs. Full Offline Pro — $19 Early-Bird (51% off $39, first 20 buyers)
 
-| Feature | Free Demo / Offline Lite ($0+) | DiffLocal Pro ($39 One-Time · $29 `PHLAUNCH`) |
+| Feature | Free Demo / Offline Lite ($0+) | DiffLocal Pro — $19 Early-Bird (51% off $39, first 20 buyers) |
 | :--- | :---: | :---: |
 | 100% Browser-Local / Zero Cloud Uploads (`connect-src 'none'`) | Yes | Yes |
 | Compare Word (`.docx`) ↔ PDF ↔ Plain Text (Mixed Formats) | Yes | Yes |
